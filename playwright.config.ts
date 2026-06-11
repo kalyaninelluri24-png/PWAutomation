@@ -13,6 +13,7 @@ export default defineConfig({
     ignoreHTTPSErrors: true,   // ✅ FIX SSL error
     trace: 'on-first-retry',
   },
+  
 
   projects: [
     {
