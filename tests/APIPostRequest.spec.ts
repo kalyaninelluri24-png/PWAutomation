@@ -1,7 +1,7 @@
 import { test , expect } from '@playwright/test';
 import fs from 'fs';
 import path from 'path';
-/*test("verify Post request response",async ({ request }) => {
+test("verify Post request response",async ({ request }) => {
    const jsonfile = "C:/Users/sanellur/PWAutomation/tests/TestData/PostRequest.json";
     
     const requestBody: any = JSON.parse(fs.readFileSync(jsonfile, 'utf-8'));
@@ -17,7 +17,7 @@ import path from 'path';
     expect(response.status()).toBe(200);
     expect(responseBody).toHaveProperty('bookingid');
 
-})*/
+})
 
 test("verify get Response", async ({ request }) => {
     const bookingid=3944;
